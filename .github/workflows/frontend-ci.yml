@@ -1,4 +1,4 @@
-name: To execute backend tests
+name: To execute frontend build
 
 on:
   push:
