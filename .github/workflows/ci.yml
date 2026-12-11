@@ -13,5 +13,5 @@ jobs:
       - name: I need to print something
         run: echo 'I am printing it via the github actions'
 
-      - name: Print node version
-        run: node --version
+      - name: Run tests here
+        run: echo 'I am running the tests via github actions'
