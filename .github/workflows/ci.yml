@@ -10,5 +10,5 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      name: I need to print something
+      - name: I need to print something
       run: echo 'I am printing it via the github actions'
